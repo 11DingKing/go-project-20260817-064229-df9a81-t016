@@ -1,0 +1,8 @@
+{
+  "port": 52289,
+  "data_file": "",
+  "fund_pool_total_cents": 10000000000,
+  "fund_pool_cap_cents": 500000000,
+  "window_duration_hours": 720,
+  "retry_interval_seconds": 30
+}
